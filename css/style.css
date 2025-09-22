@@ -1,0 +1,359 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+
+
+body{
+    background-color: rgb(253, 248, 248);
+}
+
+.areaPrincipal{
+    background-image: url(../img/fondo1.png.jpg);
+    background-repeat: no-repeat;
+    width: 100%;
+    height: auto;
+    opacity: 10;
+    -webkit-background-size:100% 100% ;
+    -moz-background-size:100% 100% ;
+    -o-background-size:100% 100% ;
+    background-size: 100% 100%;
+}
+
+#encabezado{
+    background: rgb(252, 249, 249);
+    height:200px;
+    text-align: center;
+    background-image: url(../img/Logo.png.png);
+    background-repeat: no-repeat;
+    background-size: 190px 210px;
+}
+
+.piePagina{
+   width: 100%;
+   height: 40px;
+   background: black;
+   color: white;
+   bottom: 0;
+   position: fixed;
+   left: 0;
+}
+
+ul{
+    list-style-type: none;
+    margin: 0;
+    padding: 0;
+    overflow: hidden;
+    background-color: black;
+}
+
+li{
+    float: left;
+}
+
+li a{
+    display: block;
+    color: white;
+    text-align: center;
+    padding: 10px;
+    text-decoration: none;
+}
+
+li a:hover{
+    background-color: rgb(244, 156, 24);
+}
+
+#datos{
+    width: 80%;
+    background-color: rgb(21, 21, 21);
+    height: 600px;
+    margin: auto;
+    opacity: 1;
+    color: rgb(246, 238, 238);
+    padding: 10px;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    text-align: center;
+
+}
+
+
+
+
+.about{
+    width: 100%;
+    height: 70vh;
+    padding-top: 110px;
+}
+.about .conten-about{
+    margin-left: 2%;
+    margin-right: 2%;
+    width: 96%;
+}
+.conten-about{
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 3rem;
+	
+}
+.conten-about-know{
+    width: 100%;
+    height: 50vh;
+    padding: 2rem;
+    background-color: rgba(1,1,1,.2);
+    border-radius: 10px;
+    box-shadow: 0px 0px 25px 12px rgba(0,0,0,0.3);
+    justify-content: center;
+    justify-items: center;
+    text-align: center;
+    color: var(--ligth-color);
+    transition: all .5s ease;
+    cursor: pointer;
+}
+
+.conten-about-know img{
+    width: 5rem;
+    margin-bottom: .5rem;
+    transition: all .5s ease;
+}
+.conten-about-know h2{
+    font-size: 1.5rem;
+    letter-spacing: .1rem;
+    transition: all .3s ease;
+}
+.conten-about-know .text-about{
+    text-align: justify;
+    display: none;
+    transition: all 1s ease;
+}
+.conten-about-know .view{
+    display: flex;
+    justify-content: center;
+    margin-top: 10%;
+    color: #A7A7A7;
+    transition: all .5s ease;
+}
+.conten-about-know .view i{
+    margin-left: .5rem;
+}
+.conten-about-know:hover .view{
+    display: none;
+}
+.conten-about-know:hover{
+    background-color: var(--complement-color);
+}
+.conten-about-know:hover .text-about{
+    display: flex;
+    transform: translateY(-2rem);
+}
+.conten-about-know:hover img{
+    transform: translateY(-4rem);
+}
+
+.conten-about-know:hover h2{
+    transform: translateY(-4rem);
+}
+.conten-about-know:hover .text-about{
+    transform: translateY(-1rem);
+}
+
+
+
+
+
+/* From Uiverse.io by alexruix */ 
+.card {
+ width: 320px;
+ height: 560px;
+ padding: .8em;
+ background: #f5f5f5;
+ position: relative;
+ overflow: visible;
+ display: flex;
+ flex-direction: column;
+ justify-content:center;
+ box-shadow: 0 1px 3px rgba(0,0,0,0.12), 0 1px 2px rgba(0,0,0,0.24);
+ 
+
+}
+
+.card-img {
+ 
+ height: 40%;
+ width: 100%;
+ border-radius: .5rem;
+ transition: .3s ease;
+  background-size: cover;
+  background-position: center;
+}
+
+.card-info {
+ padding-top: 10%;
+}
+
+svg {
+ width: 20px;
+ height: 20px;
+}
+
+.card-footer {
+ width: 100%;
+ display: flex;
+ justify-content: space-between;
+ align-items: center;
+ padding-top: 10px;
+ border-top: 1px solid #ddd;
+}
+
+/*Text*/
+.text-title {
+ font-weight: 900;
+ font-size: 1.2em;
+ line-height: 1.5;
+}
+
+.text-body {
+ font-size: .9em;
+ padding-bottom: 10px;
+}
+
+/*Button*/
+.card-button {
+ border: 1px solid #252525;
+ display: flex;
+ padding: .3em;
+ cursor: pointer;
+ border-radius: 50px;
+ transition: .3s ease-in-out;
+}
+
+/*Hover*/
+.card-img:hover {
+ transform: translateY(-25%);
+ box-shadow: rgba(226, 196, 63, 0.25) 0px 13px 47px -5px, rgba(180, 71, 71, 0.3) 0px 8px 16px -8px;
+}
+
+.card-button:hover {
+ border: 1px solid #ffcaa6;
+ background-color: #ffcaa6;
+}
+
+/* contenedor para poner muchas tarjetas c: */
+.contenedorCartas{
+    width: 100%;
+    height: auto;
+    display: grid;
+    grid-template-columns: repeat(3,1fr);
+    background-color: #252525;
+    gap: 2rem;
+    padding-top: 3rem;
+    
+    
+}
+
+
+.img1
+{
+    background-image: url(../img/galeria1.jpg);
+   
+}
+
+
+.img2
+{
+    background-image: url(../img/galeria1.jpg);
+   
+}
+
+
+
+/*contact*/
+.contact{
+    position: relative;
+    width: 100%;
+    height: 80vh;
+    padding-top: 1rem;
+    
+}
+.conten_contact{
+    position: absolute;
+    left: 2%;
+    right: 2%;
+    width: 96%;
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+}
+.card_contact h2, .card_ubication h2{
+    background-color: rgba(244, 31, 24, 0.6);
+    font-size: 2rem;
+    padding-bottom: 4vh;
+    text-align: center;
+
+}
+.cnt, .flw{
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    gap: 2vh;
+}
+.card_contact h3, .card_ubication h3{
+    color: #f1eeee;
+    font-size: 1.5rem;
+    padding-top: 3vh;
+    padding-bottom: 2vh;
+} 
+.card_contact ul{
+    background-color: transparent;
+    left: 2%;
+    font-size: 1.1rem;
+    color: #ddd;
+}
+
+.card_contact ul li, .card_ubication ul li{
+    background-color: transparent;
+    display: flex;
+    gap: .8rem;
+}
+.card_contact i{
+    font-size: 1.5rem;
+    background-color: #000000;
+
+}
+.card_contact p{
+    background-color:transparent;
+    transition: all .5s ease;
+}
+.conten_contact::before{
+    content: '';
+    position: absolute;
+    width: .5rem;
+    height: 100%;
+    display: flex;
+    right: 52%;
+    background-color: #fbfbfb;
+    border-radius: 10px;
+    
+}
+.cnt a, .flw a{
+    width: fit-content;
+}
+
+
+.horario{
+    color: #ddd;
+    background-color: transparent;
+    display: flex;
+    flex-direction: column;
+}
+
+.ubt{
+    color: #ddd;
+    background-color: transparent
+}
+
+.cnt p  {
+    color: #ddd;
+}
+
+.flw p{
+    color: #ddd;
+}
